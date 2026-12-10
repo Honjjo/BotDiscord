@@ -1,0 +1,1 @@
+Para rodar este projeto localmente, substitua as variáveis de configuração no arquivo server.js e bot.js pelas suas credenciais do Discord Developer Portal, ou crie um arquivo .env baseado no exemplo.
